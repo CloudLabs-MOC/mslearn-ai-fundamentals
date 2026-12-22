@@ -32,7 +32,7 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 4. Create a new **Azure Machine Learning** resource with an *Azure Machine Learning* plan. Use the following settings:
 
     - **Subscription**: Use existing Azure subscription. **(1)**
-    - **Resource group**: Select **machinelearning** **(2)**
+    - **Resource group**: Select **machinelearning-<inject key="DeploymentID" enableCopy="false"/>** **(2)**
     - **Name**: Give name **automl-workspace-<inject key="DeploymentID" enableCopy="false" /> (3)**
     - **Region**: Select **<inject key="location" enableCopy="false" />** **(4)**
     - **Storage account**: Note the default new storage account that will be created for your workspace. **(5)**
