@@ -6,11 +6,12 @@ In this module, you'll use the automated machine learning feature in **Azure Mac
 
 ## Objectives
 
-In this lab, you will perform:
+In this lab, you will complete the following tasks:
 
-- Task 1: Creating an Azure Machine Learning workspace resource
+- Task 1: Create an Azure Machine Learning workspace
 - Task 2: Use automated machine learning to train a model
 - Task 3: Deploy the model
+- Task 4: Test the deployed service
 
 ### Task 1: Create an Azure Machine Learning workspace
 
@@ -18,21 +19,21 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 
 1. In the Azure Portal, select **+ Create a resource**.
 
-    ![Picture1](media/mod1-e1t1p1.png)
+    ![Azure portal home page with Create a resource highlighted](media/mod1-e1t1p1.png)
 
-2. In the Marketplace page search for **Azure Machine Learning (1)** and select **Azure Machine Learning (2)**.
+2. On the **Marketplace** page, search for **Azure Machine Learning (1)** and select **Azure Machine Learning (2)**. If a **Private Offers are now here** message appears, select **Close**.
  
-   ![Picture1](media/ai900-12.png)
+   ![Marketplace search for Azure Machine Learning with the result selected](media/automl-marketplace-search.png)
 
 3. On the **Azure Machine Learning** page, click **Create** to proceed.
 
-   ![Picture1](media/AI-900-lab1-0.png)
+   ![Azure Machine Learning page with the Create button highlighted](media/automl-aml-create.png)
   
 4. Create a new **Azure Machine Learning** resource with an *Azure Machine Learning* plan. Use the following settings:
 
     - **Subscription**: Use existing Azure subscription. **(1)**
     - **Resource group**: Select **machinelearning** **(2)**
-    - **Name**: Give name **AI-900-Workspace-<inject key="DeploymentID" enableCopy="false" /> (3)**
+    - **Name**: Give name **automl-workspace-<inject key="DeploymentID" enableCopy="false" /> (3)**
     - **Region**: Select **<inject key="location" enableCopy="false" />** **(4)**
     - **Storage account**: Note the default new storage account that will be created for your workspace. **(5)**
     - **Key vault**: Note the default new key vault that will be created for your workspace. **(6)**
@@ -41,46 +42,34 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 
 5. Select **Review + create (9)**.
 
-    ![](media/T1S5-0707.png)
+    ![Create a machine learning workspace page with the required settings highlighted](media/T1S5-0707.png)
 
-6. After completing the validation process, click on the **Create** button located in the lower left corner of the page.
+6. After completing the validation process, click on the **Create** button in the lower-left corner of the page.
 
-   ![](media/T1S6-0707.png)
+   ![Validation passed page with the Create button highlighted](media/T1S6-0707.png)
    
-7. Wait for deployment to complete(it can take a few minutes), and then click on the **Go to resource** button. This will take you to your workspace resource.
+7. Wait for the deployment to complete (it can take a few minutes), and then click on the **Go to resource** button. This will take you to your workspace resource.
 
-   ![](media/T1S7-0707.png)
+   ![Deployment complete page with the Go to resource button highlighted](media/T1S7-0707.png)
 
-8. Select **Launch studio** (or open a new browser tab and navigate to [https://ml.azure.com](https://ml.azure.com?azure-portal=true), and if prompted, sign into **Azure Machine Learning studio** using your Microsoft account). Close any messages that are displayed.
+8. Select **Launch studio** (or open a new browser tab, go to [https://ml.azure.com](https://ml.azure.com?azure-portal=true), and if prompted, sign in to **Azure Machine Learning studio** with your lab credentials). Close any messages that are displayed.
 
-   ![](media/T1S8a-0707.png)
+   ![Workspace overview page with the Launch studio button highlighted](media/T1S8a-0707.png)
 
-   ![](media/T1S8b-0707.png)
+   ![Home page of the workspace in Azure Machine Learning studio](media/T1S8b-0707.png)
 
-9. In Azure Machine Learning studio, click on **All workspaces (1)** and the navigate to **Workspaces (2)**, you should see your newly created workspace **(3)**.
+9. In Azure Machine Learning studio, click on **All workspaces**, and then select **Workspaces (1)**. You should see your newly created workspace **(2)**. Select it to open the workspace.
 
-    ![](media/T1S9a-0707.png)
+    ![Azure Machine Learning studio with All workspaces highlighted](media/T1S9a-0707.png)
 
-    ![](media/T1S9b-0707.png)
+    ![Workspaces page showing the newly created workspace](media/T1S9b-0707.png)
 
 > **Congratulations** on completing the task! Now, it's time to validate it. Here are the steps:
 > - Hit the Validate button for the corresponding task. If you receive a success message, you can proceed to the next task.
 > - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
 > - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
 
-  <validation step="1a5a0023-c3a7-4cc3-ab1f-44441564fe74" />
-
-### Enable preview features
-
-Some features of Azure Machine Learning are in preview and need to be explicitly enabled in your workspace.
-
-1. In **Azure Machine Learning** studio, click on **manage preview features** (the loud speaker icon - &#128363;).
-
-     ![](media/lab1-5.png)
-
-1. Enable the following preview feature, if not enabled: `Guided experience to importing from external data sources (PREVIEW)`
-
-     ![](media/mod1-e1t1p7.png)
+  <validation step="b6a8a239-9bad-42aa-bd64-1588b213e891" />
 
 ### Task 2: Use automated machine learning to train a model
 
@@ -88,9 +77,9 @@ In this task, you will learn how to use automated machine learning to train a mo
 
 Automated machine learning enables you to try multiple algorithms and parameters to train multiple models and identify the best one for your data. In this exercise, you'll use a dataset of ice cream sales to train a model that predicts the demand for ice cream that should be expected on a given day, based on seasonal and meteorological features.
 
-1. In **Azure Machine Learning** studio, navigate to the **Automated ML (1)** page under **Authoring**, select  **+ New Automated ML job (2)**.
+1. In **Azure Machine Learning** studio, navigate to the **Automated ML (1)** page under **Authoring**, and select **+ New Automated ML job (2)**.
 
-   ![](media/T2S1-0707.png)  
+   ![Automated ML page with New Automated ML job highlighted](media/T2S1-0707.png)  
 
 1. Create a new Automated ML job with the following settings, using **Next (5)** as required to progress through the user interface:
 
@@ -101,64 +90,64 @@ Automated machine learning enables you to try multiple algorithms and parameters
     - **Description**: Automated machine learning for ice cream demand prediction **(3)**
     - **Tags**: Leave default **(4)**
 
-       ![](media/T2S2a-0707.png)
+       ![Basic settings page with the job name, experiment name and description](media/T2S2a-0707.png)
 
 1. On the **Task type & data** page:
 
     - **Select task type**: Regression **(1)**
     - **Select data**: Select **+ Create (2)** 
 
-        ![](media/lab1-25.png)
+        ![Task type and data page with Regression selected and Create highlighted](media/lab1-25.png)
 
-1. This will open a new Create data set page. To create new data with the following settings:
+1. This opens the **Create data asset** page. Create the data asset with the following settings:
 
     - **Data type**:
       - **Name**: `ice-cream` **(1)**
       - **Description**: `Historic ice cream sales data` **(2)**
-      - **Type**: Tabular **(3)**
+      - **Type**: Select **Tabular** **(3)** (listed under **Dataset types (from Azure ML v1 APIs)**)
       - Click **Next (4)**
 
-          ![](media/lab1-e1t2p3.png)
+          ![Data type page with the ice-cream name, description and Tabular type](media/lab1-e1t2p3.png)
       
     - **Data source**:
         - Select **From local files (1)**
         - Click **Next (2)**
 
-            ![](media/AI-900-lab1-2.png)
+            ![Data source page with From local files selected](media/automl-data-source.png)
         
     - **Destination storage type**:
         - **Datastore type**: Azure Blob Storage **(1)**
         - **Name**: workspaceblobstore **(2)**
         - Click **Next (3)**
 
-            ![](media/AI-900-lab1-3.png)
+            ![Destination storage type page with workspaceblobstore selected](media/automl-destination-storage.png)
 
     - **Files or Folder selection**:
         - **Upload files or folder**: Download and extract the contents of the folder from [`https://aka.ms/mslearn-ml-data`](https://aka.ms/mslearn-ml-data), by right-clicking the link and selecting **Copy Link**. Paste the link in a new browser tab to download the **ml-data.zip** file. 
 
-            ![](media/T2copylink-0707.png)
+            ![Copy link address option for the ml-data link](media/T2copylink-0707.png)
 
         - Extract the downloaded **ml-data.zip** by navigating to **File explorer (1)** in VM. From **Downloads (2)**, right click on **ml-data.zip** and select **Extract all (3).** Note that one of these files is **ice-cream.csv**, which contains the ice cream sales data required for this exercise. Once uploaded, click on **Next**.
 
-            ![](media/T2extract1-0707.png)
+            ![File Explorer icon on the taskbar of the virtual machine](media/T2extract1-0707.png)
 
-            ![](media/T2extract2-0707.png)              
+            ![Extract All option for the ml-data file in the Downloads folder](media/T2extract2-0707.png)              
 
     - On the **Create data asset – File or folder selection** page, click **Upload files or folder (1)** and choose **Upload files (2)** to upload files from your local drive.
 
-        ![](media/AI-900-lab1-4.png)
+        ![File or folder selection page with Upload files highlighted](media/automl-upload-files.png)
 
         - In the **Open** dialog, select **ice-cream (1)**, then click **Open (2)** to upload the file.
 
-          ![](media/lab1-e1t2p4.png)
+          ![Open dialog with the ice-cream file selected](media/lab1-e1t2p4.png)
 
         - Once the file is uploaded, verify it and click **Next**.
 
-          ![](media/lab1-e1t2p4(1).png)
+          ![Uploaded ice-cream.csv file with the Next button highlighted](media/lab1-e1t2p4(1).png)
 
     - On the **Create data asset - Settings** page, leave everything default click **Next**:
 
-        ![](media/lab1-e1t2p5.png)
+        ![Settings page showing a preview of the ice cream data](media/lab1-e1t2p5.png)
         
     - On the **Create data asset - Schema** page, 
       - Include **only** the following columns **(1)** (*Date* is unique for each row, and adds little predictive capability on its own):
@@ -169,27 +158,27 @@ Automated machine learning enables you to try multiple algorithms and parameters
         - **IceCreamsSold**
         - Review detected columns and types, then click **Next (2)**
 
-          ![](media/lab1-e1t2p6.png)
+          ![Schema page with the five required columns included](media/lab1-e1t2p6.png)
 
     - Select **Create**. 
   
-        ![](media/lab1-e1t2p7.png)
+        ![Review page of the data asset with the Create button highlighted](media/lab1-e1t2p7.png)
       
 1. After the dataset is created, select the **ice-cream (1)** dataset to continue to submit the Automated ML job. Select **Next (2)**
 
-    ![](media/lab1-e1t2p8.png)
+    ![Task type and data page with the ice-cream dataset selected](media/lab1-e1t2p8.png)
         
 1. On the **Task settings** page, configure the following settings:
 
     - **Target column**: IceCreamsSold **(1)**
 
     - Select **View additional configuration settings (2)** under Target Column:
-        - Primary metric: **R2 score** **(3)**
+        - Primary metric: **R2Score** **(3)**
         - Explain best model: **Unselected** **(4)**
         - Use all supported models: **Unselected**.  
         - Allowed models: Select only **RandomForest** and **LightGBM** **(5)** - normally you'd want to try as many as possible, but each model added increases the time it takes to run the job. Then click on **Save (6)**.
 
-          ![](media/lab1-e1t2p9.png)
+          ![Task settings page with the additional configuration pane open](media/lab1-e1t2p9.png)
 
     - **Limits**: **Expand this section**
         - Use the limits to end the training job early based on specific criteria. In this exercise, set the following limits:
@@ -197,7 +186,7 @@ Automated machine learning enables you to try multiple algorithms and parameters
         - Experiment Timeout (minutes): **15** **(2)**
         - Click **Next (3)**
 
-          ![](media/lab1-e1t2p10.png)
+          ![Limits section with the metric score threshold and experiment timeout](media/lab1-e1t2p10.png)
 
           >**Note:** It's important to set these limits when using Azure Machine Learning, as running training jobs for every possible algorithm and featurization combination could potentially take hours.
 
@@ -206,14 +195,14 @@ Automated machine learning enables you to try multiple algorithms and parameters
     - **Select compute type**: Serverless **(1)**
     - **Virtual machine type**: CPU **(2)**
     - **Virtual machine tier**: Dedicated **(3)**
-    - **Virtual machine size**: Standard_DS3_V2 **(4)**
+    - **Virtual machine size**: Standard_DS3_v2 **(4)**
     - **Number of instances**: 1 **(5)** and then select **Next (6)**
 
-      ![](media/lab1-e1t2p11.png)
+      ![Compute page with the serverless compute settings](media/lab1-e1t2p11.png)
 
 1. Select **Submit training job**. It starts automatically.
 
-   ![](media/lab1-e1t2p12.png)
+   ![Review page with Submit training job highlighted](media/lab1-e1t2p12.png)
 
 1. Wait for the job to finish. It might take around `10-15 minutes`, while now might be a good time for a coffee break!
 
@@ -223,37 +212,39 @@ When the automated machine learning job has completed, you can review the best m
 
 1. On the **Overview** tab of the automated machine learning job, note the best model summary.
 
-    ![](media/T2S11-0707.png)
+    ![Overview tab of the completed Automated ML job](media/T2S11-0707.png)
 
     > **Note**: The Warning message under the status "Warning: User specified exit score reached...". This is an expected message. Please continue to the next step.
   
 1. Select the text under **Algorithm name** for the best model to view its details.
 
-    ![](media/lab1-e1t3p2.png)
+    ![Best model summary with the algorithm name highlighted](media/lab1-e1t3p2.png)
 
     - **Overview:** General details for the child job.
 
-      ![](media/lab1-e1t3p2(1).png)
+      ![Overview tab of the best model child job](media/lab1-e1t3p2(1).png)
 
     - **Model:** Information about the model that was trained.
 
-      ![](media/lab1-e1t3p2(2).png)
+      ![Model tab with the model summary](media/lab1-e1t3p2(2).png)
 
     - **Metric:** Select the **Metrics** tab and select the **residuals** and **predicted_true** charts if they are not already selected. 
 
-      ![](media/lab1-e1t3p3.png)
+      ![Metrics tab showing the predicted_true and residuals charts](media/lab1-e1t3p3.png)
 
       >**Note:** Review the charts which show the performance of the model. The **residuals** chart shows the *residuals* (the differences between predicted and actual values) as a histogram. The **predicted_true** chart compares the predicted values against the true values.
 
     - **Outputs and logs:** Information logged during the training process.
 
-      ![](media/lab1-e1t3p2(3).png)
+      ![Outputs and logs tab of the child job](media/lab1-e1t3p2(3).png)
 
-### Task 3: Deploy and test the model
+### Task 3: Deploy the model
+
+In this task, you will deploy the best model to a managed online endpoint (shown as **Real-time endpoint** in the studio), so that it can return predictions.
 
 1. On the **Model** tab for the best model trained by your automated machine learning job, select **Deploy (1)** and select the **Real-time endpoint (2)**. 
 
-    ![](media/lab1-e1t3p4.png)
+    ![Deploy menu with Real-time endpoint highlighted](media/lab1-e1t3p4.png)
 
 1. On the Deploy window, select the following settings and click on **Deploy (8)**:
 
@@ -265,9 +256,9 @@ When the automated machine learning job has completed, you can review the best m
     - **Inferencing data collection**: *Disabled* **(6)**
     - **Package Model**: *Disabled* **(7)**
 
-      ![](media/lab1-e1t3p5.png)
+      ![Deploy pane with the endpoint and deployment settings](media/lab1-e1t3p5.png)
 
-1. Wait for the **Deploy status** to change to *Succeeded*. This may take 5-10 minutes.
+1. Wait for the **Deploy status** to change to *Succeeded*. This may take 10-15 minutes.
 
    >**Note**: Check the **Notifications** bar to verify the status of the operation.
 
@@ -276,19 +267,21 @@ When the automated machine learning job has completed, you can review the best m
 > - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
 > - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
 
-  <validation step="aa2662f4-59fd-4d38-9d2f-201214b4f21b" />
+  <validation step="83732fe0-0b01-4539-b6c4-d5f12ab2410c" />
 
 ### Task 4: Test the deployed service
 
-Now you can test your deployed service.
+In this task, you will send sample data to the endpoint and review the prediction.
 
 1. In **Azure Machine Learning** studio, on the left-hand menu, select **Endpoints (1)** and open the **Real-time endpoints (2)** in the page.
 
-    ![](media/lab1-e1t3p6.png)
+    ![Endpoints page with the real-time endpoint highlighted](media/lab1-e1t3p6.png)
 
 1. On the *real-time endpoint* page view the **Test** tab.
 
-    ![](media/lab1-e1t3p7.png)
+    ![Test tab of the real-time endpoint](media/lab1-e1t3p7.png)
+
+    > **Note**: If you see an **Endpoint unhealthy** message, the endpoint is still updating. Wait one to two minutes, and then refresh the page.
 
 1. In the **Input data to test endpoint** pane, replace the template JSON with the following input data **(1)**:
 
@@ -307,9 +300,9 @@ Now you can test your deployed service.
     }
     ```
 
-1. Click the **Test (2)** button.
+1. Click the **Test (2)** button, and view the result **(3)**.
 
-    ![](media/lab1-e1t3p8.png)
+    ![Sample input data, the Test button and the prediction result](media/lab1-e1t3p8.png)
 
 1. Review the test results, which include a predicted number of ice creams sold based on the input features - similar to this:
 

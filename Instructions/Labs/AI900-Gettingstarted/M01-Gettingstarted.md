@@ -8,17 +8,17 @@ Welcome to your Guided Lab: Automated Machine Learning using AML! We've prepared
 
 ## Overview
 
-In this hands-on lab, you'll gain practical experience in using Azure Machine Learning to automate the process of training, evaluating, and deploying machine learning models. You will learn how to create an Azure Machine Learning workspace, utilize automated machine learning to train a model, and deploy the trained model as a web service. By following step-by-step tasks, you'll explore how to configure your workspace, train a predictive model using historical data, and deploy it for real-time predictions. By the end of this lab, you'll be proficient in using Azure Machine Learning's automated capabilities, empowering you with the skills to apply machine learning in real-world scenarios without extensive coding.
+In this hands-on lab, you'll gain practical experience in using Azure Machine Learning to automate the process of training, evaluating, and deploying machine learning models. You will learn how to create an Azure Machine Learning workspace, utilize automated machine learning to train a model, and deploy the trained model to a real-time endpoint. By following step-by-step tasks, you'll explore how to configure your workspace, train a predictive model using historical data, and deploy it for real-time predictions. By the end of this lab, you'll be proficient in using Azure Machine Learning's automated capabilities, empowering you with the skills to apply machine learning in real-world scenarios without extensive coding.
 
 ## Objectives
 
-By the end of this lab, you will be able to create a workspace in Azure Machine Learning, use automated machine learning to train a predictive model, and deploy the model as a web service.
+By the end of this lab, you will be able to create a workspace in Azure Machine Learning, use automated machine learning to train a predictive model, and deploy the model to a real-time endpoint.
 
 1. **Create an Azure Machine Learning workspace**: You will learn how to set up and configure an Azure Machine Learning workspace, which is the foundation for managing your machine learning resources and experiments.
 
-2. **Train a model using automated machine learning**: You will explore how to use Azure’s automated machine learning feature to train a model that predicts bike rentals, using a dataset with historical rental data, and evaluating different models for optimal performance.
+2. **Train a model using automated machine learning**: You will explore how to use Azure’s automated machine learning feature to train a model that predicts ice cream sales, using a dataset of historical sales, seasonal and weather data, and compare different models to find the best one.
 
-3. **Deploy the model as a web service**: You will learn how to deploy the trained model as a web service for real-time predictions, enabling you to integrate the model into applications for practical use.
+3. **Deploy and test the model**: You will learn how to deploy the trained model to a managed online endpoint and test it with sample data, enabling you to integrate the model into applications for practical use.
 
 ## Pre-requisites
 
@@ -28,13 +28,13 @@ Basic knowledge of Azure Machine Learning and machine learning concepts. Familia
 
 In this hands-on lab, the architecture flow includes several essential components.
 
-1. **Azure Machine Learning Workspace and AutoML**: Set up a workspace and use AutoML to train a model on bike rental data, automatically evaluating multiple algorithms for the best performance.
+1. **Azure Machine Learning Workspace and AutoML**: Set up a workspace and use AutoML to train a model on ice cream sales data, automatically evaluating multiple algorithms for the best performance. The training job runs on serverless compute.
 
-2. **Model Deployment as a Web Service**: Deploy the trained model as a web service using Azure Container Instances, providing a REST API endpoint for real-time predictions.
+2. **Model deployment to a managed online endpoint**: Deploy the trained model to a managed online endpoint, which provides a REST API for real-time predictions.
 
 ## Architecture Diagram
 
- ![](../media/lab01-arch.jpg)
+ ![Lab architecture: create the workspace, then train and deploy the model](../media/lab01-arch.jpg)
 
 ## Explanation of Components
 
@@ -42,7 +42,9 @@ In this hands-on lab, the architecture flow includes several essential component
 
 2. **Automated Machine Learning (AutoML)**: A feature in Azure Machine Learning that automates the process of model selection, training, and evaluation. It allows users to quickly build and optimize models without extensive coding by trying multiple algorithms and configurations.
 
-# Getting Started with lab
+3. **Managed online endpoint**: A fully managed endpoint that hosts the trained model and returns predictions in real time. In Azure Machine Learning studio, it is shown as a **Real-time endpoint**.
+
+# Getting Started with the lab
  
 ## Accessing Your Lab Environment
  
@@ -64,11 +66,11 @@ To get a better understanding of your lab resources and credentials, navigate to
  
 To adjust the zoom level for the environment page, click the **A↕: 100%** icon located next to the timer in the lab environment.
 
-![](../media/zoomin.png)
+![Lab guide zoom option next to the timer](../media/zoomin.png)
 
 ## Utilizing the Split Window Feature
  
-For convenience, you can open the lab guide in a separate window by selecting the **Split Window** button from the Top right corner.
+For convenience, you can open the lab guide in a separate window by selecting the **Split Window** button from the top right corner.
  
 ![Use the Split Window Feature](../media/split-0707.png)
 
@@ -110,11 +112,11 @@ Feel free to **Start, Stop, or Restart (2)** your virtual machine as needed from
  
    - **Temporary Access Pass:** <inject key="AzureAdUserPassword"></inject>
  
-     ![Enter Your Password](../media/pass-0707.png)
+     ![Enter your Temporary Access Pass](../media/pass-0707.png)
  
 4. If prompted to stay signed in, you can click **No**.
 
-    ![](../media/stay-signed-0707.png)
+    ![Stay signed in pop-up with No selected](../media/stay-signed-0707.png)
  
 5. If a **Welcome to Microsoft Azure** pop-up window appears, simply click **Cancel**.
 
@@ -127,9 +129,9 @@ Learner Support Contacts:
 - Email Support: cloudlabs-support@spektrasystems.com
 - Live Chat Support: https://cloudlabs.ai/labs-support
 
-Click on **Next** from the lower right corner to move on to the next page.
+Click on **Next** in the lower right corner to move to the next page.
 
-   ![Start Your Azure Journey](../media/sc900-image(3).png)
+   ![Next button in the lower right corner of the lab guide](../media/automl-next.png)
 
 ## Happy Learning !!
 
