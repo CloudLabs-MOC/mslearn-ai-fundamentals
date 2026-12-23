@@ -69,7 +69,7 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 > - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
 > - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
 
-  <validation step="b6a8a239-9bad-42aa-bd64-1588b213e891" />
+  <validation step="5ce91770-a06f-401e-827a-12aa929a59c8" />
 
 ### Task 2: Use automated machine learning to train a model
 
@@ -267,7 +267,7 @@ In this task, you will deploy the best model to a managed online endpoint (shown
 > - If not, carefully read the error message and retry the step, following the instructions in the lab guide. 
 > - If you need any assistance, please contact us at cloudlabs-support@spektrasystems.com. We are available 24/7 to help you out.
 
-  <validation step="83732fe0-0b01-4539-b6c4-d5f12ab2410c" />
+  <validation step="2b3ff43e-3449-468f-8bb8-9223cb095d02" />
 
 ### Task 4: Test the deployed service
 
