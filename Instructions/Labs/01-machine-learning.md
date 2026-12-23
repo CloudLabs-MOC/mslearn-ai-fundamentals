@@ -19,15 +19,15 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 
 1. In the Azure Portal, select **+ Create a resource**.
 
-    ![Azure portal home page with Create a resource highlighted](media/mod1-e1t1p1.png)
+    ![Azure portal home page with Create a resource highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/mod1-e1t1p1.png)
 
 2. On the **Marketplace** page, search for **Azure Machine Learning (1)** and select **Azure Machine Learning (2)**. If a **Private Offers are now here** message appears, select **Close**.
  
-   ![Marketplace search for Azure Machine Learning with the result selected](media/automl-marketplace-search.png)
+   ![Marketplace search for Azure Machine Learning with the result selected](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/automl-marketplace-search.png)
 
 3. On the **Azure Machine Learning** page, click **Create** to proceed.
 
-   ![Azure Machine Learning page with the Create button highlighted](media/automl-aml-create.png)
+   ![Azure Machine Learning page with the Create button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/automl-aml-create.png)
   
 4. Create a new **Azure Machine Learning** resource with an *Azure Machine Learning* plan. Use the following settings:
 
@@ -42,27 +42,27 @@ In this task, you will create an Azure Machine Learning workspace. You will sear
 
 5. Select **Review + create (9)**.
 
-    ![Create a machine learning workspace page with the required settings highlighted](media/T1S5-0707.png)
+    ![Create a machine learning workspace page with the required settings highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S5-0707.png)
 
 6. After completing the validation process, click on the **Create** button in the lower-left corner of the page.
 
-   ![Validation passed page with the Create button highlighted](media/T1S6-0707.png)
+   ![Validation passed page with the Create button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S6-0707.png)
    
 7. Wait for the deployment to complete (it can take a few minutes), and then click on the **Go to resource** button. This will take you to your workspace resource.
 
-   ![Deployment complete page with the Go to resource button highlighted](media/T1S7-0707.png)
+   ![Deployment complete page with the Go to resource button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S7-0707.png)
 
 8. Select **Launch studio** (or open a new browser tab, go to [https://ml.azure.com](https://ml.azure.com?azure-portal=true), and if prompted, sign in to **Azure Machine Learning studio** with your lab credentials). Close any messages that are displayed.
 
-   ![Workspace overview page with the Launch studio button highlighted](media/T1S8a-0707.png)
+   ![Workspace overview page with the Launch studio button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S8a-0707.png)
 
-   ![Home page of the workspace in Azure Machine Learning studio](media/T1S8b-0707.png)
+   ![Home page of the workspace in Azure Machine Learning studio](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S8b-0707.png)
 
 9. In Azure Machine Learning studio, click on **All workspaces**, and then select **Workspaces (1)**. You should see your newly created workspace **(2)**. Select it to open the workspace.
 
-    ![Azure Machine Learning studio with All workspaces highlighted](media/T1S9a-0707.png)
+    ![Azure Machine Learning studio with All workspaces highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S9a-0707.png)
 
-    ![Workspaces page showing the newly created workspace](media/T1S9b-0707.png)
+    ![Workspaces page showing the newly created workspace](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T1S9b-0707.png)
 
 > **Congratulations** on completing the task! Now, it's time to validate it. Here are the steps:
 > - Hit the Validate button for the corresponding task. If you receive a success message, you can proceed to the next task.
@@ -79,7 +79,7 @@ Automated machine learning enables you to try multiple algorithms and parameters
 
 1. In **Azure Machine Learning** studio, navigate to the **Automated ML (1)** page under **Authoring**, and select **+ New Automated ML job (2)**.
 
-   ![Automated ML page with New Automated ML job highlighted](media/T2S1-0707.png)  
+   ![Automated ML page with New Automated ML job highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2S1-0707.png)  
 
 1. Create a new Automated ML job with the following settings, using **Next (5)** as required to progress through the user interface:
 
@@ -90,14 +90,14 @@ Automated machine learning enables you to try multiple algorithms and parameters
     - **Description**: Automated machine learning for ice cream demand prediction **(3)**
     - **Tags**: Leave default **(4)**
 
-       ![Basic settings page with the job name, experiment name and description](media/T2S2a-0707.png)
+       ![Basic settings page with the job name, experiment name and description](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2S2a-0707.png)
 
 1. On the **Task type & data** page:
 
     - **Select task type**: Regression **(1)**
     - **Select data**: Select **+ Create (2)** 
 
-        ![Task type and data page with Regression selected and Create highlighted](media/lab1-25.png)
+        ![Task type and data page with Regression selected and Create highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-25.png)
 
 1. This opens the **Create data asset** page. Create the data asset with the following settings:
 
@@ -107,47 +107,47 @@ Automated machine learning enables you to try multiple algorithms and parameters
       - **Type**: Select **Tabular** **(3)** (listed under **Dataset types (from Azure ML v1 APIs)**)
       - Click **Next (4)**
 
-          ![Data type page with the ice-cream name, description and Tabular type](media/lab1-e1t2p3.png)
+          ![Data type page with the ice-cream name, description and Tabular type](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p3.png)
       
     - **Data source**:
         - Select **From local files (1)**
         - Click **Next (2)**
 
-            ![Data source page with From local files selected](media/automl-data-source.png)
+            ![Data source page with From local files selected](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/automl-data-source.png)
         
     - **Destination storage type**:
         - **Datastore type**: Azure Blob Storage **(1)**
         - **Name**: workspaceblobstore **(2)**
         - Click **Next (3)**
 
-            ![Destination storage type page with workspaceblobstore selected](media/automl-destination-storage.png)
+            ![Destination storage type page with workspaceblobstore selected](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/automl-destination-storage.png)
 
     - **Files or Folder selection**:
         - **Upload files or folder**: Download and extract the contents of the folder from [`https://aka.ms/mslearn-ml-data`](https://aka.ms/mslearn-ml-data), by right-clicking the link and selecting **Copy Link**. Paste the link in a new browser tab to download the **ml-data.zip** file. 
 
-            ![Copy link address option for the ml-data link](media/T2copylink-0707.png)
+            ![Copy link address option for the ml-data link](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2copylink-0707.png)
 
-        - Extract the downloaded **ml-data.zip** by navigating to **File explorer (1)** in VM. From **Downloads (2)**, right click on **ml-data.zip** and select **Extract all (3).** Note that one of these files is **ice-cream.csv**, which contains the ice cream sales data required for this exercise. Once uploaded, click on **Next**.
+        - Extract the downloaded **ml-data.zip** by navigating to **File explorer (1)** in VM. From **Downloads (2)**, right click on **ml-data.zip** and select **Extract all (3).** Note that one of these files is **ice-cream.csv**, which contains the ice cream sales data required for this exercise.
 
-            ![File Explorer icon on the taskbar of the virtual machine](media/T2extract1-0707.png)
+            ![File Explorer icon on the taskbar of the virtual machine](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2extract1-0707.png)
 
-            ![Extract All option for the ml-data file in the Downloads folder](media/T2extract2-0707.png)              
+            ![Extract All option for the ml-data file in the Downloads folder](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2extract2-0707.png)              
 
     - On the **Create data asset – File or folder selection** page, click **Upload files or folder (1)** and choose **Upload files (2)** to upload files from your local drive.
 
-        ![File or folder selection page with Upload files highlighted](media/automl-upload-files.png)
+        ![File or folder selection page with Upload files highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/automl-upload-files.png)
 
         - In the **Open** dialog, select **ice-cream (1)**, then click **Open (2)** to upload the file.
 
-          ![Open dialog with the ice-cream file selected](media/lab1-e1t2p4.png)
+          ![Open dialog with the ice-cream file selected](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p4.png)
 
         - Once the file is uploaded, verify it and click **Next**.
 
-          ![Uploaded ice-cream.csv file with the Next button highlighted](media/lab1-e1t2p4(1).png)
+          ![Uploaded ice-cream.csv file with the Next button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p4(1).png)
 
     - On the **Create data asset - Settings** page, leave everything default click **Next**:
 
-        ![Settings page showing a preview of the ice cream data](media/lab1-e1t2p5.png)
+        ![Settings page showing a preview of the ice cream data](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p5.png)
         
     - On the **Create data asset - Schema** page, 
       - Include **only** the following columns **(1)** (*Date* is unique for each row, and adds little predictive capability on its own):
@@ -158,15 +158,15 @@ Automated machine learning enables you to try multiple algorithms and parameters
         - **IceCreamsSold**
         - Review detected columns and types, then click **Next (2)**
 
-          ![Schema page with the five required columns included](media/lab1-e1t2p6.png)
+          ![Schema page with the five required columns included](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p6.png)
 
     - Select **Create**. 
   
-        ![Review page of the data asset with the Create button highlighted](media/lab1-e1t2p7.png)
+        ![Review page of the data asset with the Create button highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p7.png)
       
 1. After the dataset is created, select the **ice-cream (1)** dataset to continue to submit the Automated ML job. Select **Next (2)**
 
-    ![Task type and data page with the ice-cream dataset selected](media/lab1-e1t2p8.png)
+    ![Task type and data page with the ice-cream dataset selected](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p8.png)
         
 1. On the **Task settings** page, configure the following settings:
 
@@ -178,7 +178,7 @@ Automated machine learning enables you to try multiple algorithms and parameters
         - Use all supported models: **Unselected**.  
         - Allowed models: Select only **RandomForest** and **LightGBM** **(5)** - normally you'd want to try as many as possible, but each model added increases the time it takes to run the job. Then click on **Save (6)**.
 
-          ![Task settings page with the additional configuration pane open](media/lab1-e1t2p9.png)
+          ![Task settings page with the additional configuration pane open](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p9.png)
 
     - **Limits**: **Expand this section**
         - Use the limits to end the training job early based on specific criteria. In this exercise, set the following limits:
@@ -186,7 +186,7 @@ Automated machine learning enables you to try multiple algorithms and parameters
         - Experiment Timeout (minutes): **15** **(2)**
         - Click **Next (3)**
 
-          ![Limits section with the metric score threshold and experiment timeout](media/lab1-e1t2p10.png)
+          ![Limits section with the metric score threshold and experiment timeout](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p10.png)
 
           >**Note:** It's important to set these limits when using Azure Machine Learning, as running training jobs for every possible algorithm and featurization combination could potentially take hours.
 
@@ -198,11 +198,11 @@ Automated machine learning enables you to try multiple algorithms and parameters
     - **Virtual machine size**: Standard_DS3_v2 **(4)**
     - **Number of instances**: 1 **(5)** and then select **Next (6)**
 
-      ![Compute page with the serverless compute settings](media/lab1-e1t2p11.png)
+      ![Compute page with the serverless compute settings](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p11.png)
 
 1. Select **Submit training job**. It starts automatically.
 
-   ![Review page with Submit training job highlighted](media/lab1-e1t2p12.png)
+   ![Review page with Submit training job highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t2p12.png)
 
 1. Wait for the job to finish. It might take around `10-15 minutes`, while now might be a good time for a coffee break!
 
@@ -212,31 +212,31 @@ When the automated machine learning job has completed, you can review the best m
 
 1. On the **Overview** tab of the automated machine learning job, note the best model summary.
 
-    ![Overview tab of the completed Automated ML job](media/T2S11-0707.png)
+    ![Overview tab of the completed Automated ML job](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/T2S11-0707.png)
 
     > **Note**: The Warning message under the status "Warning: User specified exit score reached...". This is an expected message. Please continue to the next step.
   
 1. Select the text under **Algorithm name** for the best model to view its details.
 
-    ![Best model summary with the algorithm name highlighted](media/lab1-e1t3p2.png)
+    ![Best model summary with the algorithm name highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p2.png)
 
     - **Overview:** General details for the child job.
 
-      ![Overview tab of the best model child job](media/lab1-e1t3p2(1).png)
+      ![Overview tab of the best model child job](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p2(1).png)
 
     - **Model:** Information about the model that was trained.
 
-      ![Model tab with the model summary](media/lab1-e1t3p2(2).png)
+      ![Model tab with the model summary](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p2(2).png)
 
     - **Metric:** Select the **Metrics** tab and select the **residuals** and **predicted_true** charts if they are not already selected. 
 
-      ![Metrics tab showing the predicted_true and residuals charts](media/lab1-e1t3p3.png)
+      ![Metrics tab showing the predicted_true and residuals charts](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p3.png)
 
       >**Note:** Review the charts which show the performance of the model. The **residuals** chart shows the *residuals* (the differences between predicted and actual values) as a histogram. The **predicted_true** chart compares the predicted values against the true values.
 
     - **Outputs and logs:** Information logged during the training process.
 
-      ![Outputs and logs tab of the child job](media/lab1-e1t3p2(3).png)
+      ![Outputs and logs tab of the child job](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p2(3).png)
 
 ### Task 3: Deploy the model
 
@@ -244,7 +244,7 @@ In this task, you will deploy the best model to a managed online endpoint (shown
 
 1. On the **Model** tab for the best model trained by your automated machine learning job, select **Deploy (1)** and select the **Real-time endpoint (2)**. 
 
-    ![Deploy menu with Real-time endpoint highlighted](media/lab1-e1t3p4.png)
+    ![Deploy menu with Real-time endpoint highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p4.png)
 
 1. On the Deploy window, select the following settings and click on **Deploy (8)**:
 
@@ -256,7 +256,7 @@ In this task, you will deploy the best model to a managed online endpoint (shown
     - **Inferencing data collection**: *Disabled* **(6)**
     - **Package Model**: *Disabled* **(7)**
 
-      ![Deploy pane with the endpoint and deployment settings](media/lab1-e1t3p5.png)
+      ![Deploy pane with the endpoint and deployment settings](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p5.png)
 
 1. Wait for the **Deploy status** to change to *Succeeded*. This may take 10-15 minutes.
 
@@ -275,15 +275,15 @@ In this task, you will send sample data to the endpoint and review the predictio
 
 1. In **Azure Machine Learning** studio, on the left-hand menu, select **Endpoints (1)** and open the **Real-time endpoints (2)** in the page.
 
-    ![Endpoints page with the real-time endpoint highlighted](media/lab1-e1t3p6.png)
+    ![Endpoints page with the real-time endpoint highlighted](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p6.png)
 
 1. On the *real-time endpoint* page view the **Test** tab.
 
-    ![Test tab of the real-time endpoint](media/lab1-e1t3p7.png)
+    ![Test tab of the real-time endpoint](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p7.png)
 
     > **Note**: If you see an **Endpoint unhealthy** message, the endpoint is still updating. Wait one to two minutes, and then refresh the page.
 
-1. In the **Input data to test endpoint** pane, replace the template JSON with the following input data **(1)**:
+1. Under **Sample inference**, in the **Input** box, replace the template JSON with the following input data **(1)**:
 
     ```json
     {
@@ -302,7 +302,7 @@ In this task, you will send sample data to the endpoint and review the predictio
 
 1. Click the **Test (2)** button, and view the result **(3)**.
 
-    ![Sample input data, the Test button and the prediction result](media/lab1-e1t3p8.png)
+    ![Sample input data, the Test button and the prediction result](https://raw.githubusercontent.com/CloudLabs-MOC/mslearn-ai-fundamentals/refs/heads/guide-labs/Instructions/Labs/media/lab1-e1t3p8.png)
 
 1. Review the test results, which include a predicted number of ice creams sold based on the input features - similar to this:
 
